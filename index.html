@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maickel Okereke - Comptable & Développeur Web</title>
+    <meta name="description" content="Expert comptable et développeur web professionnel. Services de comptabilité et développement d'applications web modernes.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Maickel Okereke</span>
+                <span class="logo-subtitle">Comptable & Dev Web</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#accueil" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#apropos" class="nav-link">À propos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link">Services</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link contact-btn">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-line">Expert-Comptable</span>
+                        <span class="title-line">&</span>
+                        <span class="title-line gradient-text">Développeur Web</span>
+                    </h1>
+                    <p class="hero-description">
+                        Alliant rigueur comptable et innovation technologique pour propulser votre entreprise vers le succès. 
+                        Solutions digitales personnalisées et expertise financière au service de votre croissance.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#services" class="btn-primary">
+                            <span>Découvrir mes services</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn-secondary">
+                            <i class="fas fa-phone"></i>
+                            <span>Me contacter</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-card card-1">
+                        <i class="fas fa-calculator"></i>
+                        <span>Comptabilité</span>
+                    </div>
+                    <div class="floating-card card-2">
+                        <i class="fas fa-code"></i>
+                        <span>Développement</span>
+                    </div>
+                    <div class="floating-card card-3">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Croissance</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg-elements">
+            <div class="bg-circle circle-1"></div>
+            <div class="bg-circle circle-2"></div>
+            <div class="bg-circle circle-3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="apropos" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Découvrez mon parcours</span>
+                <h2 class="section-title">À propos de moi</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="text-block">
+                        <h3>Un profil unique</h3>
+                        <p>
+                            Passionné par les chiffres et la technologie, j'ai développé une expertise rare qui combine 
+                            la rigueur de la comptabilité avec l'innovation du développement web. Cette dualité me permet 
+                            d'offrir des solutions complètes et parfaitement adaptées aux besoins des entreprises modernes.
+                        </p>
+                    </div>
+                    <div class="text-block">
+                        <h3>Mon approche</h3>
+                        <p>
+                            Je crois en la transformation digitale comme levier de croissance. Mon objectif est de vous 
+                            accompagner dans cette transition en combinant gestion financière optimisée et présence 
+                            digitale performante.
+                        </p>
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <i class="fas fa-chart-pie"></i>
+                            <span>Expertise Comptable</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-laptop-code"></i>
+                            <span>Développement Web</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <span>Applications Mobiles</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>Gestion de Données</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="50">0</div>
+                        <div class="stat-label">Clients satisfaits</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="100">0</div>
+                        <div class="stat-label">Projets réalisés</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" data-count="5">0</div>
+                        <div class="stat-label">Années d'expérience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Ce que je propose</span>
+                <h2 class="section-title">Mes Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Services Comptables</h3>
+                    <p>Tenue de comptabilité, déclarations fiscales, conseils en gestion financière et optimisation fiscale pour votre entreprise.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Comptabilité générale</li>
+                        <li><i class="fas fa-check"></i> Déclarations TVA</li>
+                        <li><i class="fas fa-check"></i> Bilans annuels</li>
+                        <li><i class="fas fa-check"></i> Conseil fiscal</li>
+                    </ul>
+                    <a href="#contact" class="service-btn">En savoir plus</a>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="featured-badge">Populaire</div>
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Développement Web</h3>
+                    <p>Création de sites web modernes, applications web sur mesure et solutions e-commerce performantes et sécurisées.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Sites web responsives</li>
+                        <li><i class="fas fa-check"></i> Applications web</li>
+                        <li><i class="fas fa-check"></i> E-commerce</li>
+                        <li><i class="fas fa-check"></i> Maintenance & SEO</li>
+                    </ul>
+                    <a href="#contact" class="service-btn">En savoir plus</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Consulting Digital</h3>
+                    <p>Accompagnement dans la transformation digitale, analyse des processus et recommandations stratégiques.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Audit digital</li>
+                        <li><i class="fas fa-check"></i> Stratégie web</li>
+                        <li><i class="fas fa-check"></i> Formation équipes</li>
+                        <li><i class="fas fa-check"></i> Support technique</li>
+                    </ul>
+                    <a href="#contact" class="service-btn">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Mes réalisations</span>
+                <h2 class="section-title">Portfolio</h2>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <h4>Plateforme E-commerce</h4>
+                            <p>Site de vente en ligne avec gestion complète des commandes</p>
+                            <div class="portfolio-tech">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <h4>Dashboard Comptable</h4>
+                            <p>Interface de gestion comptable avec tableaux de bord interactifs</p>
+                            <div class="portfolio-tech">
+                                <span>Vue.js</span>
+                                <span>PHP</span>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <h4>Application Mobile</h4>
+                            <p>App de gestion de facturation pour petites entreprises</p>
+                            <div class="portfolio-tech">
+                                <span>React Native</span>
+                                <span>Firebase</span>
+                                <span>Stripe</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <h4>Site Corporate</h4>
+                            <p>Site vitrine moderne pour cabinet d'expertise comptable</p>
+                            <div class="portfolio-tech">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Parlons de votre projet</span>
+                <h2 class="section-title">Contactez-moi</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Restons en contact</h3>
+                    <p>Prêt à transformer votre vision en réalité ? Discutons de votre projet et découvrons comment je peux vous aider à atteindre vos objectifs.</p>
+                    
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Téléphone</h4>
+                                <p>+33 1 23 45 67 89</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>contact@maickelokereke.fr</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Localisation</h4>
+                                <p>Paris, France</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required>
+                        <label for="name">Nom complet</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Adresse email</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <select id="service" name="service" required>
+                            <option value="">Sélectionnez un service</option>
+                            <option value="comptabilite">Services Comptables</option>
+                            <option value="developpement">Développement Web</option>
+                            <option value="consulting">Consulting Digital</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                        <label for="service">Service souhaité</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <label for="message">Votre message</label>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">
+                        <span>Envoyer le message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Maickel Okereke</h3>
+                    <p>Expert-Comptable & Développeur Web</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#services">Comptabilité</a></li>
+                            <li><a href="#services">Développement Web</a></li>
+                            <li><a href="#services">Consulting</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Informations</h4>
+                        <ul>
+                            <li><a href="#apropos">À propos</a></li>
+                            <li><a href="#portfolio">Portfolio</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Maickel Okereke. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
