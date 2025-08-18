@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --deep: #0f172a;
+  --silver: #cbd5e1;
+  --accent: #f97316;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+.glass {
+  @apply bg-white/10 dark:bg-white/5 backdrop-blur-xl border border-white/20 rounded-2xl shadow-glow;
+}
+
+.glass-hover {
+  @apply transition-transform hover:scale-[1.01] hover:shadow-glow;
+}
+
+.btn-glass {
+  @apply glass px-5 py-2 text-white border-white/30 hover:border-accent hover:text-accent;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #fff, #f97316);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
