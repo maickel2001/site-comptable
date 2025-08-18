@@ -1,0 +1,10 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# Let PHP files through
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+# Fallback to index.php for SPA routes (if using Apache)
+RewriteRule ^ index.php [QSA,L]
+</IfModule>
+
